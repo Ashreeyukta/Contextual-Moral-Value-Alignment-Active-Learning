@@ -1,0 +1,10 @@
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+rouge-score==0.1.2
+torch
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
