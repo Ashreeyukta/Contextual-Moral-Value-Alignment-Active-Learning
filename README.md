@@ -4,12 +4,16 @@
 
 This is my NLP final project on uncertainty and diversity-based active learning for contextual moral value alignment. I used the Moral Integrity Corpus (MIC) dataset and Qwen2.5-0.5B-Instruct with LoRA.
 
-## Files in this project
+## ## Files in this project
 
-- `contexual_moral_value_alignment_project_Shreeyukta_Aryal.ipynb` — main notebook to run the project.
-- `contexual_moral_value_alignment_project_Shreeyukta_Aryal.pdf` — project PDF.
-- `contexual_moral_value_alignment_project_code_Shreeyukta_Aryal.pdf` — code in PDF format.
+- `contextual_moral_value_alignment_project_Shreeyukta_Aryal.ipynb` — main Jupyter notebook containing the implementation, experiments, and saved outputs.
+- `contexual_moral_value_alignment_project_Shreeyukta_Aryal.zip` — contains the experimental results, trained model adapters, evaluation metrics, predictions, graphs, and training logs.
+- `contexual_moral_value_alignment_project_code_Shreeyukta_Aryal.pdf` — PDF version of the notebook for reference.
 - `Contextual_Moral_Value_Alignment_Through_Uncertainty_and_Diversity_Based_Active_Learning__Report_Shreeyukta_Aryal.pdf` — final research report.
+- `MIC.csv` — Moral Integrity Corpus dataset used for training and evaluation.
+- `README.md` — instructions for setting up the environment, installing packages and running the project.
+
+The ZIP file contains the completed experimental outputs, which can be reviewed without rerunning the entire notebook or retraining the models.
 
 ## 1. Requirements
 
