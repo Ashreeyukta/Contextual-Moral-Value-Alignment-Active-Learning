@@ -7,9 +7,9 @@ This is my NLP final project on uncertainty and diversity-based active learning 
 ## ## Files in this project
 
 - `contextual_moral_value_alignment_project_Shreeyukta_Aryal.ipynb` — main Jupyter notebook containing the implementation, experiments, and saved outputs.
-- `contexual_moral_value_alignment_project_Shreeyukta_Aryal.zip` — contains the experimental results, trained model adapters, evaluation metrics, predictions, graphs, and training logs.
-- `contexual_moral_value_alignment_project_code_Shreeyukta_Aryal.pdf` — PDF version of the notebook for reference.
-- `Contextual_Moral_Value_Alignment_Through_Uncertainty_and_Diversity_Based_Active_Learning__Report_Shreeyukta_Aryal.pdf` — final research report.
+- `CMVA_Final_Result_Shreeyukta_Aryal.zip` — contains the experimental results, trained model adapters, evaluation metrics, predictions, graphs, and training logs.
+- `CMVA_Final_Code_Shreeyukta_Aryal.pdf` — PDF version of the notebook for reference.
+- `CMVA_Final_Report_Shreeyukta_Aryal.pdf` — final research report.
 - `MIC.csv` — Moral Integrity Corpus dataset used for training and evaluation.
 - `README.md` — instructions for setting up the environment, installing packages and running the project.
 
